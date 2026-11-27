@@ -62,8 +62,8 @@
 | 구분 | 클래스 |
 | --- | --- |
 | 크기 | 기본 / `sbtn_small` / `sbtn_mini` |
-| 색상 (10종) | `sbtn-blue`, `sbtn-sky`, `sbtn-green`, `sbtn-purple`, `sbtn-orange`, `sbtn-red`, `sbtn-yellow`, `sbtn-dark`, `sbtn-white`, 그리고 기본 스타일 |
-| 보조 | `sbtna` (아이콘만 있는 버튼 형태) |
+| 색상 (9종) | `sbtn-blue`, `sbtn-sky`, `sbtn-green`, `sbtn-purple`, `sbtn-orange`, `sbtn-red`, `sbtn-yellow`, `sbtn-dark`, `sbtn-white` |
+| 보조 | 버튼 안에 링크(`.sbtna`)를 넣으면 글자색을 버튼에 맞춰 줍니다. |
 
 > V1.4에서 XE 기본 버튼 클래스와 충돌해 이름이 바뀌었습니다. `button_` → `sbtn_`, `button-` → `sbtn-` 로 바꿔 쓰세요. (예: `button_small button-red` → `sbtn_small sbtn-red`)
 
